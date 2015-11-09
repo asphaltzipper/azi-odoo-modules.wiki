@@ -32,6 +32,14 @@ The scheduler should only create procurement orders for future demand, and let t
 
 ## Solutions
 
+### AZI Custom Modules
+
+ - [MRP Timing Buckets](https://github.com/asphaltzipper/azi-odoo-modules/tree/master/mrp_time_bucket)
+ - [MRP Procurement Only](https://github.com/asphaltzipper/azi-odoo-modules/tree/master/mrp_procurement_only)
+
+
+### OdooMRP Custom Modules
+
 The comment by Ana Juaristi, made on [Issue 3626](https://github.com/odoo/odoo/issues/3626), indicates that OdooMRP may have, at least, a partial solution:
 
 > The problem is that in Odoo, you need to have launched all levels manufacturing orders to have the procurements created for each level.
