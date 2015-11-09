@@ -1,6 +1,15 @@
-## The Problem
+## The Problems
 
-Odoo's MRP calculation (Run Schedulers) is not optimized to minimize inventory levels. It generates MOs to build enough for all requirements at the date of earliest demand, rather than at the latest possible date.
+There are 2 problems with the way Odoo plans:
+
+ - No timing buckets
+ - No separation between planning and releasing
+
+### Timing Buckets
+
+See this [LinkedIn discussion](https://www.linkedin.com/grp/post/165657-5932979756759801857).
+
+Odoo's MRP calculation generates MOs to build enough for all requirements at the date of earliest demand, rather than at the latest possible date.
 
 For example:
 
@@ -13,14 +22,15 @@ We create 4 sales orders for product 1:
 Run Schedulers generates a single manufacturing order for product 1:
  - Qty=4, ScheduleDate=2015-11-01
 
-The result here, is that I am going to hold extra inventory for up to 4 months. The scheduler should generate separate MOs, starting according to the manufacturing leadtime and promise date.
+The scheduler should generate 4 separate MOs, scheduled to start at a date equal to the PromiseDate minus the manufacturing leadtime.
 
-Reordering Rule:
- - Minimum Quantity = 0
- - Maximum Quantity = 0
- - Quantity Multiple = 1
+### Plan/Release Separation
 
-## Analysis
+Run Schedulers creates MOs and RFQs for all future demand.  This is a problem for MTS (make-to-stock) operations.  For example, We keep a detailed production plan reaching out 3 or 4 months, and a generalized plan for the next 12 months. When my plan changes, I would be left with many unwanted orders that are difficult to delete.
+
+The scheduler should only create procurement orders for future demand, and let the user manually convert them to MOs and RFQs (run the procurement orders).  The production planner would generate MOs by running the procurement orders for this week's production. Similarly, the purchasing agent could create the RFQs only for this weeks purchases.  If the plan changes, Run Schedulers would delete all dependent procurement orders (in the non-running state), and create new ones.
+
+## Solutions
 
 The comment by Ana Juaristi, made on [Issue 3626](https://github.com/odoo/odoo/issues/3626), indicates a possible solution:
 
