@@ -32,7 +32,7 @@ The scheduler should only create procurement orders for future demand, and let t
 
 ## Solutions
 
-The comment by Ana Juaristi, made on [Issue 3626](https://github.com/odoo/odoo/issues/3626), indicates a possible solution:
+The comment by Ana Juaristi, made on [Issue 3626](https://github.com/odoo/odoo/issues/3626), indicates that OdooMRP may have, at least, a partial solution:
 
 > The problem is that in Odoo, you need to have launched all levels manufacturing orders to have the procurements created for each level.
 
