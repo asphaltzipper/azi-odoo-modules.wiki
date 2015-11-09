@@ -1,4 +1,4 @@
-# The Problem
+## The Problem
 
 Odoo's MRP calculation (Run Schedulers) is not optimized to minimize inventory levels. It generates MOs to build enough for all requirements at the date of earliest demand, rather than at the latest possible date.
 
@@ -20,7 +20,7 @@ Reordering Rule:
  - Maximum Quantity = 0
  - Quantity Multiple = 1
 
-# Analysis
+## Analysis
 
 The comment by Ana Juaristi, made on [Issue 3626](https://github.com/odoo/odoo/issues/3626), indicates a possible solution:
 
