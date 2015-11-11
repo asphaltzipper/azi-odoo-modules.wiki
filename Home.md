@@ -1,4 +1,22 @@
-# Gap Analysis
+## Modules
+
+ - account_accountant
+ - mrp
+ - mrp_operations
+ - product_extended
+ - sale_order_dates
+ - delivery
+ - stock_dropshipping
+ - product_margin
+ - sale_margin
+ - account_analytic_default
+ - account_cancel
+ - account_check_writing
+ - calendar
+ - document 
+
+
+## Gap Analysis
 
 Gaps in the capabilities of Odoo, relative to our business needs.
 
