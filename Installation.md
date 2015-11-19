@@ -16,6 +16,15 @@ module prerequisites:
   * Account Chart Template:
     * l10n_us is now empty, and imports only l10n_generic_coa
     * We should start fresh from the l10n_generic_coa module to create the l10n_us_azi module
+  * Territories vs Business-Units
+    * Profit/Loss, Balance Sheet by business unit
+      * Use account_analytic_plans module
+      * Maybe use Virtual accounts
+      * Don't use Multi-company (divisions)
+    * Current Plan
+      * Use account_analytic_plans
+      * Restructure/simplify the chart of accounts
+      * Create custom report that combines standard accounts and analytic accounts
 
 
 ## Data Import
