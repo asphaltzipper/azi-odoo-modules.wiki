@@ -1,3 +1,8 @@
+## Accounting
+
+Accounting configuration, customization, and behavior can be found [here](Accounting)
+
+
 ## Modules
 
  - account_accountant
