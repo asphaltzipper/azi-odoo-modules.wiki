@@ -1,4 +1,4 @@
 ## Accounting
 
-* Import 2 months of financial data from Intuitive.
-* Create sample P&L and BS statements for review.
+* Import 2 months of financial data from Intuitive
+* Create sample P&L and BS statements for review
