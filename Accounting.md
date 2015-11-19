@@ -9,4 +9,5 @@ A draft roadmap document for v9 accounting states the following:
 >The Storno module (putting negative values in debit and/or credit when reversing a journal entry) should be integrated by default.
 >Both Storno and AngloSaxon should be in separated module AND they must be activated by company. This would allow to have multicompanies environment, some with storno accounting, others without.
 
-Therefore, I think we will find settings that effectively enact anglo-saxon accounting, without installing a module.
+In v9, there must be a setting that affects anglo-saxon accounting, without installing a module.  See this issue: https://github.com/odoo/odoo/issues/8576
+
