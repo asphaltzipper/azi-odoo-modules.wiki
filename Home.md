@@ -31,4 +31,3 @@ Gaps in the capabilities of Odoo, relative to our business needs.
 ## Installation
 
 * Requirements and procedures can be found [here](Installation)
-* Plans for testing and evaluation can be found [here](Evaluation)
