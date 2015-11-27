@@ -6,6 +6,14 @@ module prerequisites:
 * azi_install
 * l10n_us_administrative
 
+## Settings
+
+* Sales
+  * Choose specific routes on sales order lines (Drop Shipping)
+  * Invoice delivered quantities
+  * Display 3 fields on sales orders...
+  * 
+
 ## Configuration
 
 * Accounting
