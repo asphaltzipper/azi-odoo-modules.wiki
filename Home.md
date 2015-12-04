@@ -5,7 +5,13 @@ Accounting configuration, customization, and behavior can be found [here](Accoun
 
 ## Manufacturing
 
-We have 3 main issues with MRP: [Manufacturing](Manufacturing)
+We have 3 main issues with MRP:
+
+  - [Low-Level-Code](Low-Level-Code)
+  - [MRP Timing](MRP Timing)
+    - Need timing buckets
+    - Need to not create MOs and RFQs
+
 
 ## Modules
 
@@ -24,13 +30,6 @@ We have 3 main issues with MRP: [Manufacturing](Manufacturing)
  - calendar
  - document 
 
-
-## Gap Analysis
-
-Gaps in the capabilities of Odoo, relative to our business needs.
-
- - [Low-Level-Code](Low-Level-Code)
- - [MRP Timing](MRP Timing)
 
 ## Installation
 
