@@ -3,6 +3,10 @@
 Accounting configuration, customization, and behavior can be found [here](Accounting)
 
 
+## Manufacturing
+
+We have 3 main issues with MRP: [Manufacturing](Manufacturing)
+
 ## Modules
 
  - account_accountant
