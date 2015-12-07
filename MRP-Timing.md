@@ -54,3 +54,6 @@ The comment by Ana Juaristi, made on [Issue 3626](https://github.com/odoo/odoo/i
 
 > Afterwards, we also have the "stock_planning_" modules set where you can see date by date how many products you will need from today to the date you select (day by day, week to week... and so on )
 
+Ana's recommendation:
+* Plan with procurements only: procurement_plan_* modules
+* Timing buckets: stock_planning_* modules
