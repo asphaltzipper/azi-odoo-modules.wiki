@@ -12,9 +12,12 @@ We have 3 main issues with MRP:
     - Need timing buckets
     - Need to not create MOs and RFQs
 
-And, probably a few minor issues:
+And, a few minor issues:
 * Pegging
   * Possibly provided by procurement_plan_mrp
+* Master Schedule
+  * Use MOs for now
+  * Maybe find a simple module that manages procurement orders like master schedule entries
 
 ## Modules
 
