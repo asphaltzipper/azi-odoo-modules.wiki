@@ -17,6 +17,7 @@ And, a few minor issues:
   * Possibly provided by procurement_plan_mrp
 * Master Schedule
   * Use MOs for now
+    * A better (custom) calendar view would be helpful
   * Maybe find a simple module that manages procurement orders like master schedule entries
 
 ## Modules
