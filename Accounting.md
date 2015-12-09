@@ -1,4 +1,16 @@
+### Reporting
+
 We require detailed financial reporting by department, sales region, product family, etc.
+
+
+### Sales Tax
+
+We need to track and report sales tax by customer location.
+
+* Apply sales tax by city, county, state
+  * Import tax data from [STC clearinghouse](http://thestc.com) per customer ship-to location
+  * Integrate with TaxCloud or STC for calculating sales tax on the fly
+* Store tax exemption certs per customer per state
 
 
 ### Configuration
@@ -83,4 +95,3 @@ A draft roadmap document for v9 accounting states the following:
 >Both Storno and AngloSaxon should be in separated module AND they must be activated by company. This would allow to have multicompanies environment, some with storno accounting, others without.
 
 In v9, there is a checkbox setting that affects anglo-saxon accounting, without installing a module.  See this issue: https://github.com/odoo/odoo/issues/8576 for additional settings.
-
