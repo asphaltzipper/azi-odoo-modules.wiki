@@ -2,6 +2,19 @@
 
 We require detailed financial reporting by department, sales region, product family, etc.
 
+Modules:
+* account_analytic_default
+* account_analytic_plans (not in v9)
+
+Reporting Criteria:
+* Product Family
+  * Can't create analytic defaults on product categories
+  * Assign analytic defaults per product template
+    * Would all variants then get the same analytic assignment?
+* Sales Region
+  * Can't create analytic defaults on sales teams
+  * Would have to assign analytic rules per customer
+  * Can we automate this through our sales_team_region module?
 
 ### Sales Tax
 
@@ -64,7 +77,7 @@ Vehicle registration for the outside salesman in sales region BU01 would be reco
   * Region -> BU01 (100%)
   * Auto Expense -> Auto Reg/Insurance (100%)
 
-In v9, there is no hierarchy among accounts.  We are to use tags to group accounts.
+In v9, there is no hierarchy among accounts (general or analytic).  We are to use tags to group accounts.
 
 In v9, there is no module account_analytic_plans.  I need to search for a replacement, or upgrade it.
 
