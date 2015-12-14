@@ -26,6 +26,8 @@ And, a few minor issues:
 * Blanket purchase orders
   * No core module... maybe it can be done [manually?](https://www.odoo.com/forum/help-1/question/blanket-po-is-it-possible-1366)
   * There is an [OCA module](https://github.com/OCA/purchase-workflow/tree/9.0/purchase_order_type)
+    * purchase_partial_invoicing
+    * purchase_partner_invoice_method
 
 
 ## Modules
