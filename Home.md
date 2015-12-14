@@ -24,8 +24,8 @@ And, a few minor issues:
 ## Purchasing
 
 * Blanket purchase orders
-  * Simply doesn't exist... maybe it can be done manually?
-  * [Blanket PO - Is it possible?](https://www.odoo.com/forum/help-1/question/blanket-po-is-it-possible-1366)
+  * No core module... maybe it can be done [manually?](https://www.odoo.com/forum/help-1/question/blanket-po-is-it-possible-1366)
+  * There is an [OCA module](https://github.com/OCA/purchase-workflow/tree/9.0/purchase_order_type)
 
 
 ## Modules
