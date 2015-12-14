@@ -7,10 +7,10 @@ Accounting configuration, customization, and behavior can be found [here](Accoun
 
 We have 3 main issues with MRP:
 
-  - [Low-Level-Code](Low-Level-Code)
-  - [MRP Timing](MRP Timing)
-    - Need timing buckets
-    - Need to not create MOs and RFQs
+* [Low-Level-Code](Low-Level-Code)
+* [MRP Timing](MRP Timing)
+  * Need timing buckets
+  * Need to not create MOs and RFQs
 
 And, a few minor issues:
 * Pegging
@@ -19,6 +19,14 @@ And, a few minor issues:
   * Use MOs for now
     * A better (custom) calendar view would be helpful
   * Maybe find a simple module that manages procurement orders like master schedule entries
+
+
+## Purchasing
+
+* Blanket purchase orders
+  * Simply doesn't exist... maybe it can be done manually?
+  * [Blanket PO - Is it possible?](https://www.odoo.com/forum/help-1/question/blanket-po-is-it-possible-1366)
+
 
 ## Modules
 
