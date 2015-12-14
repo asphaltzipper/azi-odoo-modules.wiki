@@ -28,7 +28,12 @@ We need to track and report sales tax by customer location.
 
 ### Configuration
 
-IntuitiveERP Account Structure:
+#### Product Costing
+
+In IntuitiveERP, we use LastCost.  Odoo doesn't have that.  The OCA module [purchase_last_price_info](https://github.com/OCA/purchase-workflow/tree/9.0/purchase_last_price_info) will show the last cost.  StandardCost is recommended for manufacturing environments where the purchase price of parts is mostly fixed.  We were using StandardCost, but we were having a lot of variance.  That is partly caused by purchasing in varying quantities with different quantity based price breaks.  Maybe we should use StandardCost, and try to account for price breaks with supplier quantity pricing tables.
+
+
+## Chart of Accounts## Structure:
 
 * TYPE: Operating Expense
   * GROUP: Administration & Finance
