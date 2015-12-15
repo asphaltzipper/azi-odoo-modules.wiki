@@ -56,4 +56,7 @@ The comment by Ana Juaristi, made on [Issue 3626](https://github.com/odoo/odoo/i
 
 Ana's recommendation:
 * Plan with procurements only: procurement_plan_* modules
-* Timing buckets: stock_planning_* modules
+  * This is not general purpose MRP
+  * procurement_plan_* is for managing specific demands
+  * This module has no effect on the behavior of run_scheduler
+* Visualize demand and supply by time period: stock_planning_* modules
