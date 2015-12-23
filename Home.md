@@ -29,9 +29,10 @@ And, a few minor issues:
     * purchase_partial_invoicing
     * purchase_partner_invoice_method
 * Bin/Kanban Ordering;
+  * Create procurement requests (like the Procurement Request on the product form) by scanning barcodes from all bins on the to-be-ordered shelf
+  * There used to be a purchase_request module... now provided by Procurement Request button?
   * https://github.com/Mwatchorn26/purchase_request
-  * Barcode scan
-  * https://apps.openerp.com/apps/modules/7.0/purchase_request/
+  * Probably need a custom module to group and manage procurements from bin scans
 
 
 ## Modules
