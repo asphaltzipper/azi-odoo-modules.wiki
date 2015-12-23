@@ -28,6 +28,10 @@ And, a few minor issues:
   * There is an [OCA module](https://github.com/OCA/purchase-workflow/tree/9.0/purchase_order_type)
     * purchase_partial_invoicing
     * purchase_partner_invoice_method
+* Bin/Kanban Ordering;
+  * https://github.com/Mwatchorn26/purchase_request
+  * Barcode scan
+  * https://apps.openerp.com/apps/modules/7.0/purchase_request/
 
 
 ## Modules
