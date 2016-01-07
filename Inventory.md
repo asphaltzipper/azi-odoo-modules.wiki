@@ -12,4 +12,8 @@ We can't work around the bug by simply changing the state to confirm, because th
 Possible fixes:
 
 * Change the code in stock.inventory.prepare_inventory() to update Theoretical Quantity, rather than delete existing inventory lines (also change the view to show them when at draft state)
-* Change the import method to advance the inventory header to the confirm state 
+* Change the import method to advance the inventory header to the confirm state
+
+
+Fix from URSA:
+Choose "manually select products" after the import.  Then the lines should display.
