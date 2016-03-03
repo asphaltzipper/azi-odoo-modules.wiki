@@ -15,7 +15,12 @@ It seems we looked at this before.  It had the wrong order of operations.  It sh
 https://github.com/odoo/odoo/pull/8183
 
 
+
 ## Autopost Created Moves option removed
 
-It doesn't exist anymore.  Just use the account_cancel module.
+It doesn't exist anymore.  It appears that journal entries all autopost.  There is a button no the journal entry to reverse the entry.  Or, use the account_cancel module.
 
+
+## Journal entry date != stock move date
+
+Investigating
