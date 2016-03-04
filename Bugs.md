@@ -24,3 +24,12 @@ It doesn't exist anymore.  It appears that journal entries all autopost.  There 
 ## Journal entry date != stock move date
 
 Investigating
+
+
+## form default dates are wrong
+
+Actually gets the last restart date of the service.
+
+For example: date_order field on purchase.order calls fields.Datetime.now().  The purchase order actually gets an older date than that.
+
+```date_order = fields.Datetime('Order Date', required=True, states=READONLY_STATES, select=True, copy=False, default=fields.Datetime.now(),```
