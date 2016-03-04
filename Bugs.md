@@ -21,9 +21,11 @@ https://github.com/odoo/odoo/pull/8183
 It doesn't exist anymore.  It appears that journal entries all autopost.  There is a button no the journal entry to reverse the entry.  Or, use the account_cancel module.
 
 
-## Journal entry date != stock move date
+## Journal entry date != actual stock move date
 
-Investigating
+This problem applies to purchase orders and manufacturing orders.  The order_date from the PO (date_planned from the MO) is carried through to the journal entry date.  The following issue (for sales orders) is similar, although it may describe the problem inaccurately (move.date vs move.date_expected).
+
+https://github.com/odoo/odoo/issues/4894
 
 
 ## form default dates are wrong
