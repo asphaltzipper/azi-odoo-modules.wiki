@@ -35,3 +35,8 @@ Actually gets the last restart date of the service.
 For example: date_order field on purchase.order calls fields.Datetime.now().  The purchase order actually gets an older date than that.
 
 ```date_order = fields.Datetime('Order Date', required=True, states=READONLY_STATES, select=True, copy=False, default=fields.Datetime.now(),```
+
+
+## No warning for product with no orderpoint
+
+https://github.com/odoo/odoo/issues/3137
