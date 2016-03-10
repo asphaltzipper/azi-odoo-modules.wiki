@@ -33,6 +33,10 @@ And, a few minor issues:
   * There used to be a purchase_request module... now provided by Procurement Request button?
   * https://github.com/Mwatchorn26/purchase_request
   * Probably need a custom module to group and manage procurements from bin scans
+* Subscriptions
+  * For example: Bulk weld gasses
+  * Sometimes a 3 year contract
+  * Need to generate purchase orders, and tie them to the contract/subscription
 
 
 ## Modules
