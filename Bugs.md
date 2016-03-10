@@ -40,3 +40,11 @@ For example: date_order field on purchase.order calls fields.Datetime.now().  Th
 ## No warning for product with no orderpoint
 
 https://github.com/odoo/odoo/issues/3137
+
+
+## Wrong distribution on PO line qty_received
+
+qty_received distributed wrong with multi PO lines for the same product
+
+https://github.com/asphaltzipper/azi-odoo-modules/issues/4
+
