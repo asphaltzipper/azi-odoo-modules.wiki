@@ -60,3 +60,19 @@ Ana's recommendation:
   * procurement_plan_* is for managing specific demands
   * This module has no effect on the behavior of run_scheduler
 * Visualize demand and supply by time period: stock_planning_* modules
+
+
+More details from Ana on [Issue 9877](https://github.com/odoo/odoo/issues/9877)
+
+>Yes... it has been like that in every Odoo, OpenERP version I know. 
+The issue here is that you can not plan lowest levels MO's if you don't launch high level MO's.
+
+>This is... all dates are calculated from the date you push a button, be confirm SO, confirm MO and so on. Procurement will be created with that date, so... manufacture delay or customer delay will be calculated using that date. 
+On the other side, you need to confirm orders from high level to lowest levels so... there is no way to plan without launching every MO's. If you need cancelling one MO, it's a nightmare because you don't know the lower affected level MO's
+
+>It's because of that reason we made procurement_plan and procurement_plan_mrp modules.
+With them you can split all manufacturing levels from one procurement. It will calculate the lowest level procurements date taking in mind manufacturing delays + supplier delays(product to buy) and confirming procurements will create the manufacturing or purchase orders on the order you want.
+
+>We added the "level" field on procurements so... all of them created automatically, will be numbered with level higher that 0 and the ones created by system will be level=0
+
+>To test this modules you should also include procurement_orderpoint_no_confirm and procurement_mrp_no_confirm. It's quite complex to explain a customer why system is not only creating manufacturing orders but also confirming them.
